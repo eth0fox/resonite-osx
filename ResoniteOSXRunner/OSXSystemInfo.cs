@@ -12,6 +12,8 @@ class OSXSystemInfo : ISystemInfo {
     public string OperatingSystem { get; }
     public string CPU { get; }
     public string GPU { get; }
+    public CPU_Vendor CPU_Vendor => FrooxEngine.CPU_Vendor.Unknown;
+    public GPU_Vendor GPU_Vendor => FrooxEngine.GPU_Vendor.Unknown;
     public int? PhysicalCores { get; }
     public long MemoryBytes { get; }
     public long VRAMBytes { get; }

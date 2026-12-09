@@ -57,7 +57,7 @@ dotnet build ./ResoniteOSXRunner
 
 TMPDIR=$reso_tempdir \
 RENDERIDE_INTERPROCESS_DIR=$reso_tempdir \
-	./ResoniteOSXRunner/bin/Debug/net10.0/ResoniteOSXRunner \
+	./ResoniteOSXRunner/bin/Debug/net11.0/ResoniteOSXRunner \
 	-rendererpath "$SCRIPT_PATH/scripts/renderer-wrapper.sh" \
 	-shmprefix $QUEUE_NAME \
 	${extraLaunchArgs[@]} 
