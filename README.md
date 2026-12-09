@@ -22,7 +22,7 @@ This assumes you're running on an Apple Silicon Mac. Intel Macs are not supporte
     - [x] Crunch decompression. (compression should be working - need to test if other people can see your screenshots)
  - [ ] Platform integration
     - [x] System info (identifies as Platform.OSX, shows correct CPU & GPU model in logs)
-    - [x] Clipboard
+    - [ ] Clipboard (missing file url support)
     - [ ] Saving screenshots to disk doesn't seem to work
     - [ ] Drag and drop (this would require work on Renderide side)
 

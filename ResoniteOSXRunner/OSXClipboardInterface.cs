@@ -14,9 +14,6 @@ public class OSXClipboardInterface  : IClipboardInterface, IDisposable {
         }
     }
 
-    
-    
-
     private NSArray stringTypes = NSArray.with([NSPasteboard.NSPasteboardTypeString]);
     private NSArray imgType = NSArray.with([NSPasteboard.NSPasteboardTypePng]);
     private NSArray fileType = NSArray.with([NSPasteboard.NSPasteboardTypeFileUrl]);
@@ -64,6 +61,7 @@ public class OSXClipboardInterface  : IClipboardInterface, IDisposable {
         pasteboard?.clearContents();
         return Task.FromResult(pasteboard?.setStringForType(NSPasteboard.NSPasteboardTypeString, text) == true);
     }
+    public Task<bool> SetFiles(List<string> files) => Task.FromResult(false);
     public Task<bool> SetBitmap(Bitmap2D bitmap) {
         using MemoryStream imgStream = new MemoryStream();
         bitmap.Save(imgStream, "tiff");
