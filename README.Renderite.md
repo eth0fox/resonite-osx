@@ -25,15 +25,6 @@ particular:
   Copy `renderite_binaries/{engine,renderer}.YellowDogMan.Cloudtoid.Interprocess.dll` to `resonite/` and `resonite/Renderer/Renderite.Renderer_Data/Managed`
   respectively. Then, copy both files `renderite_binaries/shmbridge.{dll,so}` to `resonite/Renderer/`.
 
-- Finally, the renderer uses a Linux-specific interface to determine if
-  the engine is still running. A patched version of Renderite.Unity is
-  in the repository and sources are available at
-  https://github.com/nullobsi/Renderite which disables the check
-  entirely, and fixes the loading of shader asset bundles on CrossOver.
-
-  Copy `renderite_binaries/Renderite.Unity.dll` to
-  `resonite/Renderer/Renderite.Renderer_Data/Managed`.
-
 - The script assumes you have installed CrossOver to the default
   locations and have a bottle called "Resonite" with DXMT. **DXMT** is
   the only working graphics engine for now!
